@@ -48,7 +48,7 @@ function displayWeather(data) {
         </div>
 
         <div class="card-body">
-            <img src="../images/conditions/${day.day.condition.text}.svg  " alt="${day.day.condition.text}" />
+            <img src="./images/conditions/${day.day.condition.text}.svg  " alt="${day.day.condition.text}" />
             <div class="degree">${hourData.temp_c}C°</div>
         </div>
 
